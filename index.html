@@ -337,6 +337,19 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .channels{grid-template-columns:repeat(4,minmax(0,1fr))}
 @media (max-width:1000px){.channels{grid-template-columns:1fr 1fr}}
 @media (max-width:760px){.channels{grid-template-columns:1fr}}
+/* 가로형 11편: 최신작 1편 크게 + 2칸 x 5줄 */
+.grid-h .work:first-child{grid-column:1/-1}
+.grid-h .work:first-child .screen{aspect-ratio:21/9}
+.grid-h .work:first-child .screen .t{font-size:clamp(26px,3.6vw,44px)}
+@media (max-width:760px){.grid-h .work:first-child .screen{aspect-ratio:16/9}}
+/* 용도별 툴 6칸 */
+.cats{grid-template-columns:repeat(6,minmax(0,1fr))}
+@media (max-width:1000px){.cats{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:760px){.cats{grid-template-columns:1fr 1fr}}
+/* 세로형 18편: 수상작 2편을 맨 윗줄에 2칸씩 + 4칸 x 4줄 */
+.grid-v .work.award,.grid-v .work.award:first-child{grid-column:span 2;grid-row:auto}
+.grid-v .work.award .screen,.grid-v .work.award:first-child .screen{aspect-ratio:9/8;flex:none}
+.grid-v .work.award .screen .t,.grid-v .work.award:first-child .screen .t{font-size:clamp(22px,2.6vw,34px)}
 </style>
 </head>
 <body>
@@ -411,7 +424,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
         <div class="cat"><div class="mono">Generation</div><b>이미지·영상 생성</b><p>ChatGPT, Flow, MiniMax H3, Seedance</p></div>
         <div class="cat"><div class="mono">Music</div><b>음악·CM송</b><p>Suno</p></div>
         <div class="cat"><div class="mono">Voice</div><b>내레이션</b><p>타입캐스트</p></div>
-        <div class="cat"><div class="mono">Edit</div><b>편집·효과</b><p>CapCut</p></div>
+        <div class="cat"><div class="mono">Edit</div><b>편집·효과</b><p>CapCut, Claude</p></div>
+        <div class="cat"><div class="mono">Motion Design</div><b>텍스트 애니메이션</b><p>Claude</p></div>
       </div>
     </div>
   </section>
@@ -426,7 +440,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
         <div class="step"><div class="no">01</div><h3>기획</h3><p>주최 측 메시지를 한 줄 컨셉으로 정리하고 대본·콘티를 씁니다.</p><div class="tl">ChatGPT · Claude · Gemini</div></div>
         <div class="step"><div class="no">02</div><h3>이미지·영상 생성</h3><p>장면별 이미지를 먼저 만들고, 그 이미지로 영상을 생성합니다. 톤이 맞을 때까지 다시 만듭니다.</p><div class="tl">ChatGPT · Flow · MiniMax H3 · Seedance</div></div>
         <div class="step"><div class="no">03</div><h3>음악·내레이션</h3><p>브랜드 이름이 귀에 남는 CM송을 만들고 내레이션을 입힙니다.</p><div class="tl">Suno · 타입캐스트</div></div>
-        <div class="step"><div class="no">04</div><h3>편집·효과</h3><p>자막·효과·전환·싱크를 맞춰 플랫폼 규격(9:16, 16:9)으로 내보냅니다.</p><div class="tl">CapCut</div></div>
+        <div class="step"><div class="no">04</div><h3>편집·효과</h3><p>자막·효과·전환·싱크를 맞춰 플랫폼 규격(9:16, 16:9)으로 내보냅니다.</p><div class="tl">CapCut · Claude</div></div>
       </div>
     </div>
   </section>
@@ -539,6 +553,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 const W=[
  {v:1,id:"2A1fqXvqsTQ",t:"당신의 상상이, 미래의 신세계가 되다",org:"광주신세계",tags:["기업홍보","인터뷰"],award:"2등 수상 · 상금 100만원",dur:"1일",tools:["ChatGPT","Claude","Gemini","Flow","Suno","CapCut","타입캐스트"],h:28,h2:45},
  {v:1,id:"xhz7kFzFKWY",t:"아직도 나를 몰라?",org:"하이라이트TV",award:"우수상 수상 · 상금 50만원",tags:["AI 광고","코믹 판타지"],dur:"1일",tools:["ChatGPT","Claude","Flow","Suno","CapCut","타입캐스트"],h:315,h2:55},
+ {v:1,id:"gEUGZzJFSLs",t:"수상할 정도로 편리하다!",org:"서민금융진흥원",tags:["서민금융통합지원센터 홍보","AI CF"],dur:"1일",tools:["ChatGPT","Claude","Flow","Suno","CapCut"],h:120,h2:60},
+ {v:1,id:"gnT63kk59W4",t:"보이지 않는 화살",org:"한국인터넷기업협회",tags:["사이버 폭력 예방 홍보","AI CF"],dur:"1일",tools:["ChatGPT","Claude","Flow","Suno","CapCut"],h:250,h2:330},
  {v:1,id:"Mv3rKQus6eU",t:"최종 합격자는 나무엑스",org:"SK인텔릭스",tags:["제품홍보","AI CF"],dur:"1일",tools:["ChatGPT","Claude","Flow","Suno","CapCut"],h:160,h2:200},
  {v:1,id:"pXZKVeB7MVI",t:"장려금이 필요해",org:"국세청",tags:["근로·자녀장려금 홍보","AI CF"],dur:"1일",tools:["ChatGPT","Claude","Flow","Suno","CapCut"],h:45,h2:15},
  {v:1,id:"g9r6XB2imaA",t:"전북에 푹 빠졌쏭",org:"전북특별자치도",tags:["관광지 홍보","AI CF"],dur:"1일",tools:["ChatGPT","Claude","Flow","Suno","CapCut"],h:150,h2:55},
@@ -553,6 +569,7 @@ const W=[
  {v:1,id:"fFZ08i5fNmY",t:"빛나! 빛나! 화성!",org:"화성특례시",tags:["도시홍보","CM송"],dur:"1일",tools:["ChatGPT","Claude","Gemini","Flow","Suno","CapCut"],h:330,h2:20},
  {v:1,id:"TGkUDmpgRI8",t:"나주본색(羅州本色)",org:"나주시",tags:["영산강축제 홍보","패러디"],dur:"1일",tools:["ChatGPT","Claude","MiniMax H3","Flow","Suno","CapCut"],h:0,h2:30},
  {v:1,id:"6bE-qLhw_L0",t:"과학관이 살아있다",org:"국립과천과학관",tags:["기관홍보","코믹"],dur:"1일",tools:["ChatGPT","Claude","MiniMax H3","Flow","Suno","CapCut"],h:180,h2:130},
+ {v:0,id:"P3libxrTtL0",t:"나를 사랑하는 또 하나의 기준",org:"매일경제",tags:["연금 홍보","AI CF"],dur:"1일",tools:["ChatGPT","Claude","Flow","Suno","CapCut"],h:215,h2:40},
  {v:0,id:"iGGq_GAEcpA",t:"갓지은 쉼터",org:"CJ제일제당",tags:["햇반 30주년 홍보","AI CF"],dur:"1일",tools:["ChatGPT","Claude","Flow","MiniMax H3","Suno","CapCut"],h:35,h2:20},
  {v:0,id:"jgtar7RHvKc",t:"이런 휴게소 있었으면 좋겠어!",org:"한국도로공사",tags:["기업홍보","AI CF"],dur:"1일",tools:["ChatGPT","Claude","Flow","Suno","CapCut"],h:95,h2:170},
  {v:0,id:"fm4HEtj63io",t:"음성으로 가을을 담겠소",org:"충북 음성군",tags:["도시홍보","AI CF"],dur:"1일",tools:["ChatGPT","Claude","Flow","Suno","CapCut"],h:25,h2:45},
