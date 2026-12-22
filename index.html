@@ -358,6 +358,16 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .grid-v .work.award .screen,.grid-v .work.award:first-child .screen,.grid-v .work.feat .screen{aspect-ratio:4/5;flex:none}
 .grid-v .work.feat .screen .t{font-size:clamp(20px,2.2vw,30px)}
 @media (max-width:760px){.grid-v{grid-template-columns:repeat(2,minmax(0,1fr))}.grid-v .work{grid-column:auto}.grid-v .work.award,.grid-v .work.award:first-child,.grid-v .work.feat{grid-column:span 2}.grid-v .work.award .screen,.grid-v .work.feat .screen{aspect-ratio:9/8}}
+
+/* 세로형 20편: 수상작 2편(1줄) + 최신작 2편(1줄) + 4칸 x 4줄 */
+.grid-v .work.award,.grid-v .work.award:first-child,.grid-v .work.feat{grid-column:span 6}
+.grid-v .work.award .screen,.grid-v .work.award:first-child .screen,.grid-v .work.feat .screen{aspect-ratio:9/8}
+.grid-v .work.feat .screen .t{font-size:clamp(22px,2.6vw,34px)}
+/* 가로형 12편: 2칸 x 6줄 */
+.grid-h .work:first-child{grid-column:auto}
+.grid-h .work:first-child .screen{aspect-ratio:16/9}
+.grid-h .work:first-child .screen .t{font-size:clamp(19px,1.9vw,25px)}
+@media (max-width:760px){.grid-v .work.award,.grid-v .work.award:first-child,.grid-v .work.feat{grid-column:span 2}}
 </style>
 </head>
 <body>
@@ -561,6 +571,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 const W=[
  {v:1,id:"2A1fqXvqsTQ",t:"당신의 상상이, 미래의 신세계가 되다",org:"광주신세계",tags:["기업홍보","인터뷰"],award:"2등 수상 · 상금 100만원",dur:"1일",tools:["ChatGPT","Claude","Gemini","Flow","Suno","CapCut","타입캐스트"],h:28,h2:45},
  {v:1,id:"xhz7kFzFKWY",t:"아직도 나를 몰라?",org:"하이라이트TV",award:"우수상 수상 · 상금 50만원",tags:["AI 광고","코믹 판타지"],dur:"1일",tools:["ChatGPT","Claude","Flow","Suno","CapCut","타입캐스트"],h:315,h2:55},
+ {v:1,id:"YbHkZ6sbli8",t:"대한민국을 깨워라!",org:"충청남도 자치경찰위원회",tags:["교통안전 콘텐츠","AI CF"],dur:"1일",tools:["ChatGPT","Claude","Flow","Suno","CapCut"],feat:1,h:200,h2:20},
  {v:1,id:"oINUnIdq7cg",t:"대한민국을 깨워라!",org:"(주)종근당",tags:["깨노니 제품 홍보","AI CF"],dur:"1일",tools:["ChatGPT","Claude","Flow","Suno","CapCut"],feat:1,h:20,h2:300},
  {v:1,id:"gEUGZzJFSLs",t:"수상할 정도로 편리하다!",org:"서민금융진흥원",tags:["서민금융통합지원센터 홍보","AI CF"],dur:"1일",tools:["ChatGPT","Claude","Flow","Suno","CapCut"],h:120,h2:60},
  {v:1,id:"gnT63kk59W4",t:"보이지 않는 화살",org:"한국인터넷기업협회",tags:["사이버 폭력 예방 홍보","AI CF"],dur:"1일",tools:["ChatGPT","Claude","Flow","Suno","CapCut"],h:250,h2:330},
@@ -578,6 +589,7 @@ const W=[
  {v:1,id:"fFZ08i5fNmY",t:"빛나! 빛나! 화성!",org:"화성특례시",tags:["도시홍보","CM송"],dur:"1일",tools:["ChatGPT","Claude","Gemini","Flow","Suno","CapCut"],h:330,h2:20},
  {v:1,id:"TGkUDmpgRI8",t:"나주본색(羅州本色)",org:"나주시",tags:["영산강축제 홍보","패러디"],dur:"1일",tools:["ChatGPT","Claude","MiniMax H3","Flow","Suno","CapCut"],h:0,h2:30},
  {v:1,id:"6bE-qLhw_L0",t:"과학관이 살아있다",org:"국립과천과학관",tags:["기관홍보","코믹"],dur:"1일",tools:["ChatGPT","Claude","MiniMax H3","Flow","Suno","CapCut"],h:180,h2:130},
+ {v:0,id:"6ZzTWUezGJc",t:"처음 만나는 모든 순간",org:"㈜와이비엠",tags:["수능영어교재 홍보","AI CF"],dur:"1일",tools:["ChatGPT","Claude","Flow","Suno","CapCut"],h:230,h2:180},
  {v:0,id:"P3libxrTtL0",t:"나를 사랑하는 또 하나의 기준",org:"매일경제",tags:["연금 홍보","AI CF"],dur:"1일",tools:["ChatGPT","Claude","Flow","Suno","CapCut"],h:215,h2:40},
  {v:0,id:"iGGq_GAEcpA",t:"갓지은 쉼터",org:"CJ제일제당",tags:["햇반 30주년 홍보","AI CF"],dur:"1일",tools:["ChatGPT","Claude","Flow","MiniMax H3","Suno","CapCut"],h:35,h2:20},
  {v:0,id:"jgtar7RHvKc",t:"이런 휴게소 있었으면 좋겠어!",org:"한국도로공사",tags:["기업홍보","AI CF"],dur:"1일",tools:["ChatGPT","Claude","Flow","Suno","CapCut"],h:95,h2:170},
