@@ -374,6 +374,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .grid-h .work:first-child .screen{aspect-ratio:21/9}
 .grid-h .work:first-child .screen .t{font-size:clamp(26px,3.6vw,44px)}
 @media (max-width:760px){.grid-h .work:first-child .screen{aspect-ratio:16/9}.grid-h .work:first-child .screen .t{font-size:22px}}
+
+/* 운영채널 5개 */
+.channels{grid-template-columns:repeat(5,minmax(0,1fr))}
+@media (max-width:1100px){.channels{grid-template-columns:repeat(6,minmax(0,1fr))}.channels .ch{grid-column:span 2}.channels .ch:nth-child(n+4){grid-column:span 3}}
+@media (max-width:760px){.channels{grid-template-columns:1fr}.channels .ch,.channels .ch:nth-child(n+4){grid-column:auto}}
+.channels .ch{padding:24px 22px}.channels .ch p{word-break:keep-all}.channels .ch .url{font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 </style>
 </head>
 <body>
@@ -519,7 +525,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <div class="wrap">
       <div class="sec-hd">
         <div><div class="mono">Channels</div><h2>운영 채널</h2></div>
-        <p>직접 운영하는 블로그와 유튜브 채널입니다.</p>
+        <p>직접 운영하는 블로그·유튜브·인스타그램 채널입니다.</p>
       </div>
       <div class="channels">
         <a class="ch" href="https://blog.naver.com/the-financial" target="_blank" rel="noopener">
@@ -545,6 +551,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
           <b>까닭뮤직</b>
           <p>AI로 만드는 음악 채널</p>
           <div class="url">youtube.com/@kkadakmusic</div>
+        </a>
+        <a class="ch" href="https://www.instagram.com/popolulu.chaos/" target="_blank" rel="noopener">
+          <div class="mono">Instagram <em>Reels ↗</em></div>
+          <b>포포와 루루</b>
+          <p>날다람쥐 캐릭터 포포와 루루의 공감 릴스 채널</p>
+          <div class="url">instagram.com/popolulu.chaos</div>
         </a>
       </div>
     </div>
